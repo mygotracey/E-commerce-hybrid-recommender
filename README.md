@@ -1,5 +1,3 @@
-# E-commerce-hybrid-recommender
-End-to-end e-commerce recommendation system combining collaborative filtering, SVD, and content-based signals with a popularity cold-start fallback and Streamlit app.
 # E-Commerce Hybrid Recommendation System
 
 An end-to-end retail recommendation engine combining **Collaborative Filtering (CF)**, **Matrix Factorization (SVD)**, and **Content-Based Filtering**, deployed with an interactive **Streamlit** dashboard. The system handles both returning shoppers and cold-start users through a popularity-based fallback.
